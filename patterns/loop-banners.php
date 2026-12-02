@@ -17,7 +17,7 @@ if ( $banners_query->have_posts() ) :
 	while ( $banners_query->have_posts() ) :
 		$banners_query->the_post();
 		?>
-		<div class="container banner-item d-none">
+		<div class="container banner-item">
             <?php the_content(); ?>
 		</div>
 		<?php
