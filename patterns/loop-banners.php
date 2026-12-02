@@ -17,13 +17,7 @@ if ( $banners_query->have_posts() ) :
 	while ( $banners_query->have_posts() ) :
 		$banners_query->the_post();
 		?>
-		<div class="banner-item d-none">
-			<?php
-			if ( has_post_thumbnail() ) {
-				the_post_thumbnail( 'full' );
-			}
-			?>
-			<h3><?php the_title(); ?></h3>
+		<div class="container banner-item d-none">
             <?php the_content(); ?>
 		</div>
 		<?php
