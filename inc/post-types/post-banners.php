@@ -41,6 +41,7 @@ function registrar_post_type_banners() {
         'public'                => true,
         'show_ui'               => true,
         'show_in_menu'          => true,
+        'show_in_rest'          => true,
         'menu_position'         => 10,
 		'menu_icon'			    => 'dashicons-cover-image',
         'show_in_admin_bar'     => true,
